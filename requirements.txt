@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+ultralytics>=8.1.0
+opencv-python-headless==4.10.0.84
+numpy>=1.26.0
+Pillow>=10.2.0
+ensemble-boxes>=1.0.9
+torch>=2.1.0
+torchvision>=0.16.0

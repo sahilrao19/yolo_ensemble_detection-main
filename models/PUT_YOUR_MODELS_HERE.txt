@@ -1,0 +1,7 @@
+Place your two trained weight files here:
+
+  best_n.pt   <-- rename your "best.pt" to this
+  best_s.pt   <-- rename your "best (1).pt" to this
+
+(Or just edit the paths directly in the app's sidebar if you'd rather
+keep your original filenames.)
